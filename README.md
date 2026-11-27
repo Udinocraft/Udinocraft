@@ -1,18 +1,31 @@
 <div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=680&lines=Oi%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;Hi%2C+I'm+CyberMota+%F0%9F%91%8B;Cybersecurity+Student+%7C+Red+Team+%26+Web;Python+%7C+Linux+%7C+Networking+%7C+C" alt="CyberMota Typing Banner" />
-
+  <table>
+    <tr>
+      <td align="center" valign="middle" width="72%">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;Hi%2C+I'm+CyberMota+%F0%9F%91%8B;Cybersecurity+Student+%7C+Red+Team+%7C+Web;Python+%7C+C+%7C+Linux+%7C+Networking+%7C+C" alt="CyberMota Typing Banner" />
+      </td>
+      <td align="center" valign="middle" width="28%">
+        <img src="https://github.com/Udinocraft.png" width="130" height="130" style="border-radius: 50%;" alt="CyberMota Avatar" />
+      </td>
+    </tr>
+  </table>
 </div>
 
-### 🛠️ Stacks e Tecnologias / Stacks & Technologies
+### ▫ Stacks e Tecnologias / Stacks & Technologies
 
-<p>
-  <img align="center" alt="Python" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Linux" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="C" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=450&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Security+%26+Low-Level+Development" alt="Stacks Animation" />
 </p>
 
-### 📂 Repositórios em destaque / Featured Repositories
+<p align="left">
+  <img align="center" alt="Python" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="C" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
+  <img align="center" alt="Linux" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
+  <img align="center" alt="PyCharm" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg">
+  <img align="center" alt="CLion" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg">
+</p>
+
+### ▫ Repositórios em destaque / Featured Repositories
 
 | Projeto / Project | Descrição / Description | Link |
 | :--- | :--- | :--- |
@@ -21,16 +34,16 @@
 | **Py-Nmap** | Scanner de portas e redes em Python inspirado no Nmap para estudo prático. | [Acessar / Open](https://github.com/Udinocraft/Py-Nmap) |
 | **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://github.com/Udinocraft/CrackLab) |
 
-### 🌐 Redes Sociais / Social Media
+### ▫ Redes Sociais / Social Media
 
 | Plataforma / Platform | Perfil / Handle | Link |
 | :--- | :--- | :--- |
-| **YouTube** | `@cyb3rmota` | [Canal / Channel](https://youtube.com/@cyb3rmota?si=KEyPTWcfBCAtcYt2) |
-| **Instagram** | `@uri3lmota` | [Perfil / Profile](https://www.instagram.com/uri3lmota?gwpx=aHhmYTR1dGN3cGs4) |
+| **YouTube** | `@cyb3rmota` | [Canal / Channel](https://youtube.com/@cyb3rmota?si=KEvPTWcfBCAtcYt2) |
+| **Instagram** | `@uri3lmota` | [Perfil / Profile](https://www.instagram.com/uri3lmota?igsh=aHhwYTR1dGN3cGs4) |
 
 ```text
 $ whoami
-CyberMota — Estudante de Segurança Cibernética / Cybersecurity Student
+CyberMota - Estudante de Segurança Cibernética / Cybersecurity Student
 
 $ cat about.txt
 • Estudante de Segurança Cibernética focado em construir base prática.
