@@ -14,13 +14,14 @@
 ### ▫ Stacks e Tecnologias / Stacks & Technologies
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=450&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Security+%26+Low-Level+Development" alt="Stacks Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=480&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux+%E2%80%A2+HTML;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Security+%26+Low-Level+Development" alt="Stacks Animation" />
 </p>
 
 <p align="left">
   <img align="center" alt="Python" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="C" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
   <img align="center" alt="Linux" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
+  <img align="center" alt="HTML5" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="PyCharm" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg">
   <img align="center" alt="CLion" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg">
 </p>
@@ -34,12 +35,14 @@
 | **Py-Nmap** | Scanner de portas e redes em Python inspirado no Nmap para estudo prático. | [Acessar / Open](https://github.com/Udinocraft/Py-Nmap) |
 | **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://github.com/Udinocraft/CrackLab) |
 
-### ▫ Redes Sociais / Social Media
+### ▫ Redes Sociais e Contato / Social Media & Contact
 
 | Plataforma / Platform | Perfil / Handle | Link |
 | :--- | :--- | :--- |
+| **Website / Portfólio** | `cybermota-site.vercel.app` | [Acessar / Open](https://cybermota-site.vercel.app/) |
 | **YouTube** | `@cyb3rmota` | [Canal / Channel](https://youtube.com/@cyb3rmota?si=KEvPTWcfBCAtcYt2) |
-| **Instagram** | `@cybermota` | [Perfil / Profile](https://www.instagram.com/cyber.mota/) |
+| **Instagram** | `@cyber.mota` | [Perfil / Profile](https://www.instagram.com/cyber.mota/) |
+| **E-mail** | `cybermota14@gmail.com` | [Enviar / Send](mailto:cybermota14@gmail.com) |
 
 ```text
 $ whoami
