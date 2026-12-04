@@ -39,7 +39,7 @@
 | Plataforma / Platform | Perfil / Handle | Link |
 | :--- | :--- | :--- |
 | **YouTube** | `@cyb3rmota` | [Canal / Channel](https://youtube.com/@cyb3rmota?si=KEvPTWcfBCAtcYt2) |
-| **Instagram** | `@uri3lmota` | [Perfil / Profile](https://www.instagram.com/uri3lmota?igsh=aHhwYTR1dGN3cGs4) |
+| **Instagram** | `@cybermota` | [Perfil / Profile](https://www.instagram.com/cyber.mota/) |
 
 ```text
 $ whoami
