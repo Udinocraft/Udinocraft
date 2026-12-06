@@ -31,8 +31,7 @@
 | Projeto / Project | Descrição / Description | Link |
 | :--- | :--- | :--- |
 | **WebAtlas** | Projeto web voltado a mapeamento e exploração na área de redes e segurança. | [Acessar / Open](https://github.com/Udinocraft/WebAtlas) |
-| **Simulador-Linux** | Simulador interativo de ambiente e comandos Linux em Python para prática no terminal. | [Acessar / Open](https://github.com/Udinocraft/Simulador-Linux) |
-| **Py-Nmap** | Scanner de portas e redes em Python inspirado no Nmap para estudo prático. | [Acessar / Open](https://github.com/Udinocraft/Py-Nmap) |
+| **Simulador-Linux** | Simulador interativo com interface visual e comandos Linux em Python. | [Acessar / Open](https://github.com/Udinocraft/Simulador-Linux) |
 | **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://github.com/Udinocraft/CrackLab) |
 
 ### ▫ Redes Sociais e Contato / Social Media & Contact
