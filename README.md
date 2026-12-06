@@ -2,7 +2,7 @@
   <table>
     <tr>
       <td align="center" valign="middle" width="72%">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;Hi%2C+I'm+CyberMota+%F0%9F%91%8B;Cybersecurity+Student+%7C+Red+Team+%7C+Web;Python+%7C+C+%7C+Linux+%7C+Networking+%7C+C" alt="CyberMota Typing Banner" />
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;Hi%2C+I'm+CyberMota+%F0%9F%91%8B;Cybersecurity+%E2%80%A2+Vibe+Coder+%E2%80%A2+Infra;Linux+%7C+Bash+%7C+C+%7C+Python+%7C+HTML+%26+CSS" alt="CyberMota Typing Banner" />
       </td>
       <td align="center" valign="middle" width="28%">
         <img src="https://github.com/Udinocraft.png" width="130" height="130" style="border-radius: 50%;" alt="CyberMota Avatar" />
@@ -10,11 +10,10 @@
     </tr>
   </table>
 </div>
-
 ### ▫ Stacks e Tecnologias / Stacks & Technologies
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=480&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux+%E2%80%A2+HTML;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Security+%26+Low-Level+Development" alt="Stacks Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=520&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux+%E2%80%A2+Bash+%E2%80%A2+HTML+%26+CSS;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Cybersecurity%2C+Networking+%26+Infra" alt="Stacks Animation" />
 </p>
 
 <p align="left">
@@ -22,6 +21,7 @@
   <img align="center" alt="C" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
   <img align="center" alt="Linux" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
   <img align="center" alt="HTML5" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS3" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="PyCharm" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg">
   <img align="center" alt="CLion" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg">
 </p>
@@ -31,7 +31,7 @@
 | Projeto / Project | Descrição / Description | Link |
 | :--- | :--- | :--- |
 | **WebAtlas** | Projeto web voltado a mapeamento e exploração na área de redes e segurança. | [Acessar / Open](https://github.com/Udinocraft/WebAtlas) |
-| **Simulador-Linux** | Simulador interativo com interface visual e comandos Linux em Python. | [Acessar / Open](https://github.com/Udinocraft/Simulador-Linux) |
+| **Simulador-Linux** | Simulador interativo de ambiente e comandos Linux com interface visual e integração de varredura de redes do antigo projeto Py-Nmap para prática em terminal e segurança. | [Acessar / Open](https://github.com/Udinocraft/Simulador-Linux) |
 | **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://github.com/Udinocraft/CrackLab) |
 
 ### ▫ Redes Sociais e Contato / Social Media & Contact
@@ -45,15 +45,15 @@
 
 ```text
 $ whoami
-CyberMota - Estudante de Segurança Cibernética / Cybersecurity Student
+CyberMota — Cybersecurity • Vibe Coder • Networking & Infra
 
 $ cat about.txt
-• Estudante de Segurança Cibernética focado em construir base prática.
-  / Cybersecurity student focused on building strong hands-on foundations.
-• Estudando Python, Linux, redes e expandindo conhecimentos em C.
-  / Studying Python, Linux, networking, and expanding skills in C.
-• Desenvolvendo ferramentas, simuladores e laboratórios práticos.
-  / Building tools, simulators, and practical labs for a solid portfolio.
+- Focado em Segurança Cibernética, infraestrutura e redes de computadores, unindo teoria e prática.
+  / Focused on Cybersecurity, infrastructure, and computer networking, bridging theory and hands-on practice.
+- Vibe Coder construindo ferramentas, simuladores visuais e automações com Linux, Bash, C, Python, HTML & CSS.
+  / Vibe Coder building tools, visual simulators, and automations using Linux, Bash, C, Python, HTML & CSS.
+- Desenvolvendo laboratórios ofensivos, scanners de rede e ambientes interativos para estudo contínuo.
+  / Developing offensive labs, network scanners, and interactive environments for continuous learning.
 
 $ status
-Building practical offensive & networking labs | Learning C & lower-level systems
+Building visual security tools, networking labs & exploring low-level C and Linux infrastructure.
