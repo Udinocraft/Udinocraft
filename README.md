@@ -13,7 +13,7 @@
 ### ▫ Stacks e Tecnologias / Stacks & Technologies
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=520&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux+%E2%80%A2+Bash+%E2%80%A2+HTML+%26+CSS;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion;%3E+Cybersecurity%2C+Networking+%26+Infra" alt="Stacks Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2000&pause=600&color=00BFFF&vCenter=true&repeat=true&width=520&height=30&lines=%3E+Python+%E2%80%A2+C+%E2%80%A2+Linux+%E2%80%A2+Bash+%E2%80%A2+HTML+%26+CSS;%3E+IDEs%3A+PyCharm+%E2%80%A2+CLion+%E2%80%A2+Claude+Code;%3E+Cybersecurity%2C+Networking+%26+Infra" alt="Stacks Animation" />
 </p>
 
 <p align="left">
@@ -24,6 +24,7 @@
   <img align="center" alt="CSS3" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="PyCharm" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg">
   <img align="center" alt="CLion" height="40" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg">
+  <img align="center" alt="Claude Code" height="40" width="48" src="https://devicons.io/devicons/icons/claude-code.svg">
 </p>
 
 ### ▫ Repositórios em destaque / Featured Repositories
