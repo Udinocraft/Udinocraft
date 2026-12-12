@@ -33,7 +33,7 @@
 | :--- | :--- | :--- |
 | **WebAtlas** | Projeto web voltado a mapeamento e exploração na área de redes e segurança. | [Acessar / Open](https://github.com/Udinocraft/WebAtlas) |
 | **Simulador-Linux** | Simulador interativo de ambiente e comandos Linux com interface visual e integração de varredura de redes do antigo projeto Py-Nmap para prática em terminal e segurança. | [Acessar / Open](https://github.com/Udinocraft/Simulador-Linux) |
-| **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://github.com/Udinocraft/CrackLab) |
+| **CrackLab** | Laboratório prático voltado a testes de autenticação e segurança ofensiva. | [Acessar / Open](https://cracklab-two.vercel.app/) |
 
 ### ▫ Redes Sociais e Contato / Social Media & Contact
 
