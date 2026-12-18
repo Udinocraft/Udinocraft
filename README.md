@@ -1,15 +1,15 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:003d26,100:00FF9C&height=210&section=header&text=CyberMota&fontSize=72&fontColor=00FF9C&fontAlignY=36&animation=fadeIn&desc=Cybersecurity%20%E2%80%A2%20Networking%20%26%20Infra%20%E2%80%A2%20Vibe%20Coder&descSize=18&descAlignY=58&descColor=E6FFF5" width="100%" alt="CyberMota header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:003d26,100:00FF9C&height=210&section=header&text=CyberMota&fontSize=72&fontColor=00FF9C&fontAlignY=36&animation=fadeIn&desc=Cybersecurity%20%E2%80%A2%20Networking%20%E2%80%A2%20Infra%20%E2%80%A2%20Vibe%20Coder&descSize=18&descAlignY=58&descColor=E6FFF5" width="100%" alt="CyberMota header" />
 
 <a href="https://cybermota-site.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=%3E+Ol%C3%A1%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;%3E+Eu+quebro+coisas+para+entender+como+proteg%C3%AA-las;%3E+I+break+things+to+learn+how+to+protect+them;%3E+Linux+%E2%80%A2+Redes+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Bash;%3E+Labs+ofensivos+%7C+Simuladores+%7C+Sites" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=%3E+Ol%C3%A1%2C+eu+sou+o+CyberMota+%F0%9F%91%8B;%3E+Quebro+coisas+para+aprender+a+proteg%C3%AA-las;%3E+I+break+things+to+learn+how+to+protect+them;%3E+Linux+%E2%80%A2+Redes+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Bash;%3E+Labs+ofensivos+%7C+Simuladores+%7C+Sites" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://cybermota-site.vercel.app/"><img src="https://img.shields.io/badge/Website-cybermota--site-00FF9C?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=0d1117" alt="Website" /></a>
+<a href="https://cybermota-site.vercel.app/"><img src="https://img.shields.io/badge/Website-cybermota--site-00FF9C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Website" /></a>
 <a href="https://youtube.com/@cyb3rmota"><img src="https://img.shields.io/badge/YouTube-@cyb3rmota-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
 <a href="https://www.instagram.com/cyber.mota/"><img src="https://img.shields.io/badge/Instagram-@cyber.mota-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
 <a href="mailto:cybermota14@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-00BFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="E-mail" /></a>
@@ -34,11 +34,11 @@ Aprendo construindo: transformo teoria em **laboratórios, simuladores e ferrame
 
 > *I'm **CyberMota** — a Cybersecurity, Networking & Infra builder. I learn by building: turning theory into **labs, simulators and visual tools** anyone can open and understand.*
 
-**🛡️ Segurança ofensiva** — labs de autenticação e força bruta para estudar ataques *e* defesas
-**🌐 Redes & Infra** — mapeamento, varredura e documentação de serviços
-**🐧 Linux & Low-level** — terminal, Bash e C até entender o que acontece por baixo
-**⚡ Vibe Coding** — ideias que viram produto rápido, com IA como copiloto
-**💻 Sites sob medida** — crio sites profissionais através do [Cybermota Website](https://cybermota-site.vercel.app/)
+- **🛡️ Segurança ofensiva** — labs de autenticação e força bruta para estudar ataques *e* defesas
+- **🌐 Redes & Infra** — mapeamento, varredura e documentação de serviços
+- **🐧 Linux & Low-level** — terminal, Bash e C até entender o que acontece por baixo
+- **⚡ Vibe Coding** — ideias que viram produto rápido, com IA como copiloto
+- **💻 Sites sob medida** — crio sites profissionais através do [Cybermota Website](https://cybermota-site.vercel.app/)
 
 </td>
 <td width="38%" valign="top" align="center">
