@@ -34,7 +34,7 @@ Aprendo construindo: transformo teoria em **laboratórios, simuladores e ferrame
 
 > *I'm **CyberMota** — a Cybersecurity, Networking & Infra builder. I learn by building: turning theory into **labs, simulators and visual tools** anyone can open and understand.*
 
-- **🛡️ Segurança ofensiva** — labs de autenticação e força bruta para estudar ataques *e* defesas
+- **🛡️ Segurança ofensiva** — labs de força bruta, SQL injection, DoS e engenharia social para estudar ataques *e* defesas
 - **🌐 Redes & Infra** — mapeamento, varredura e documentação de serviços
 - **🐧 Linux & Low-level** — terminal, Bash e C até entender o que acontece por baixo
 - **⚡ Vibe Coding** — ideias que viram produto rápido, com IA como copiloto
@@ -90,60 +90,157 @@ $ status --now
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 ## ⌬ Projetos em destaque / Featured Projects
 
+<sub>👉 Clique na imagem para abrir o projeto · <i>Click the image to open the project</i></sub>
+
+<!-- ─────────────── CrackLab ─────────────── -->
+### 🔓 CrackLab <sup><code>v3.0</code></sup>
+
+**Quebre senhas. Entenda segurança.** Um jogo educacional de cibersegurança com back-end em C e interface web, onde você ataca e defende um site contra um bot.
+<br/><sub><i>Break passwords. Understand security. An educational cybersecurity game with a C back-end and a web UI.</i></sub>
+
+<a href="https://cracklab-two.vercel.app/"><img src="assets/projects/cracklab.webp" width="100%" alt="CrackLab: tela inicial com a escolha entre Vítima e Invasor" /></a>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔓 [CrackLab](https://cracklab-two.vercel.app/)
-<img src="https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=00FF9C" alt="C" /> <img src="https://img.shields.io/badge/Offensive%20Security-0d1117?style=flat-square&logoColor=00FF9C" alt="Offensive Security" />
-
-Laboratório de **força bruta em C** com cenário vítima × atacante. Veja um ataque acontecer passo a passo — e entenda por que senhas fracas caem.
-
-<sub>*Brute-force simulation lab in C with a victim × attacker setup.*</sub>
-
-[**▶ Abrir demo**](https://cracklab-two.vercel.app/) · [Código](https://github.com/Udinocraft/CrackLab)
+**🎮 Como se joga**
+- Escolha um lado: **Vítima** (defende), **Invasor** (ataca) ou **Administrador** (monta um duelo bot × bot e aposta no vencedor)
+- 4 modos: **força bruta, SQL injection, DoS e engenharia social**
+- Senhas guardadas com **Argon2id**, comparadas com SHA-256 para mostrar por que o hash importa
+- Tudo é **simulado**: nenhum tráfego real, nenhuma senha real quebrada
 
 </td>
 <td width="50%" valign="top">
 
-### 🐧 [Simulador-Linux](https://github.com/Udinocraft/Simulador-Linux)
-<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00FF9C" alt="Python" /> <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=00FF9C" alt="Linux" />
-
-Um **Linux simulado em Python** com interface visual, comandos reais e a varredura de rede do antigo Py-Nmap — para praticar terminal sem medo de quebrar nada.
-
-<sub>*A visual Linux simulator in Python with built-in network scanning.*</sub>
-
-[**▶ Ver repositório**](https://github.com/Udinocraft/Simulador-Linux)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗺️ [WebAtlas](https://github.com/Udinocraft/WebAtlas)
-<img src="https://img.shields.io/badge/Research-0d1117?style=flat-square&logoColor=00FF9C" alt="Research" /> <img src="https://img.shields.io/badge/Surface%20%26%20Dark%20Web-0d1117?style=flat-square&logoColor=00FF9C" alt="Surface & Dark Web" />
-
-Mapeamento educacional da **Surface Web e da Dark Web**: análise de serviços, classificação de risco, ferramentas e documentação técnica.
-
-<sub>*Educational research & mapping of the Surface and Dark Web.*</sub>
-
-[**▶ Ver repositório**](https://github.com/Udinocraft/WebAtlas)
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 [Cybermota Website](https://cybermota-site.vercel.app/)
-<img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF9C" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&logo=css&logoColor=00FF9C" alt="CSS" />
-
-Meu site oficial: a identidade da marca, meus projetos e o serviço de **criação de sites**. Precisa de um? É por aqui.
-
-<sub>*My official site — brand, projects and website-building services.*</sub>
-
-[**▶ Visitar site**](https://cybermota-site.vercel.app/) · [Código](https://github.com/Udinocraft/Cybermota---Web)
+**⚙️ Por dentro**
+- Servidor HTTP próprio em **C11**, com sockets POSIX e threads
+- API JSON local ligando o C à interface em HTML, CSS e JS
+- **16 idiomas**, incluindo árabe da direita para a esquerda
+- Placar em "cabo de guerra" Vítima × Invasor, com histórico de partidas
 
 </td>
 </tr>
 </table>
+
+<img src="https://img.shields.io/badge/C11-0d1117?style=flat-square&logo=c&logoColor=00FF9C" alt="C11" /> <img src="https://img.shields.io/badge/Argon2id-0d1117?style=flat-square&logoColor=00FF9C" alt="Argon2id" /> <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-0d1117?style=flat-square&logo=javascript&logoColor=00FF9C" alt="HTML/CSS/JS" /> <img src="https://img.shields.io/badge/16%20idiomas-0d1117?style=flat-square&logo=googletranslate&logoColor=00FF9C" alt="16 idiomas" /> &nbsp; [**▶ Jogar agora**](https://cracklab-two.vercel.app/) · [Código](https://github.com/Udinocraft/CrackLab)
+
+<br/>
+
+<!-- ─────────────── Simulador-Linux ─────────────── -->
+### 🐧 Simulador-Linux
+
+**Um desktop inspirado no Linux, feito do zero em Python.** Login, janelas, aplicativos e um terminal de verdade, com varredura de rede embutida.
+<br/><sub><i>A Linux-inspired desktop built from scratch in Python, with a real terminal and built-in network scanning.</i></sub>
+
+<a href="https://github.com/Udinocraft/Simulador-Linux"><img src="assets/projects/simulador-linux.webp" width="100%" alt="Simulador-Linux: terminal rodando uma varredura Py-Nmap sobre a área de trabalho" /></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🖥️ O sistema**
+- Tela de login e bloqueio de sessão, com limite de tentativas
+- Área de trabalho em **Tkinter** com janelas independentes
+- Navegador, calculadora, calendário, relógios mundiais e gerenciador de pastas
+- Plataforma com **5 jogos**
+
+</td>
+<td width="50%" valign="top">
+
+**💻 O terminal**
+- Comandos do Linux (`ls -la`, `cd`, `mkdir`, `cat`, `rm`, `uname -a`...) num sistema de arquivos virtual
+- **Py-Nmap 2.0**: varredura TCP real, com portas, serviços e banners
+- Gerador de senhas com `secrets`, histórico e efeito Matrix
+- Interface e documentação em PT-BR e EN-UK
+
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/Python%203.9%2B-0d1117?style=flat-square&logo=python&logoColor=00FF9C" alt="Python" /> <img src="https://img.shields.io/badge/Tkinter%20GUI-0d1117?style=flat-square&logoColor=00FF9C" alt="Tkinter" /> <img src="https://img.shields.io/badge/Py--Nmap-0d1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C" alt="Py-Nmap" /> <img src="https://img.shields.io/badge/POO-0d1117?style=flat-square&logoColor=00FF9C" alt="POO" /> &nbsp; [**▶ Ver repositório**](https://github.com/Udinocraft/Simulador-Linux)
+
+<br/>
+
+<!-- ─────────────── WebAtlas ─────────────── -->
+### 🗺️ WebAtlas <sup><code>v1.4</code></sup>
+
+**Pesquisa independente que documenta e mapeia serviços da Surface Web e da Dark Web**, com classificação de risco, evidências e mapas visuais.
+<br/><sub><i>Independent research documenting and mapping Surface Web and Dark Web services, with risk ratings, evidence and visual maps.</i></sub>
+
+<a href="https://github.com/Udinocraft/WebAtlas"><img src="assets/projects/webatlas.webp" width="100%" alt="WebAtlas: mapa completo da web, versão 1.4" /></a>
+
+<table>
+<tr>
+<td align="center" width="16%"><b>124</b><br/><sub>sites</sub></td>
+<td align="center" width="16%"><b>20</b><br/><sub>categorias</sub></td>
+<td align="center" width="16%"><b>16</b><br/><sub>países</sub></td>
+<td align="center" width="16%"><b>212</b><br/><sub>documentações</sub></td>
+<td align="center" width="16%"><b>108</b><br/><sub>avisos de risco</sub></td>
+<td align="center" width="16%"><b>0</b><br/><sub>endereços .onion</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🔎 Método**
+- Cada serviço ganha um ID único (`WEB-XXX` / `DARK-XXX`)
+- Risco em níveis 🟢 🟡 🔴 ⚪, e cada nível define uma conduta: vermelho é **não acessar**
+- Evidências com capturas de tela, HTML e fontes externas
+- Relatórios em PT-BR e EN-GB, mapas físicos e digitais
+
+</td>
+<td width="50%" valign="top">
+
+**🛡️ Ética em primeiro lugar**
+- Nenhum endereço `.onion` é registrado
+- Sites de alto risco são documentados só por fontes externas, sem acesso
+- 81 sites da Surface Web e 43 da Dark Web, em 5 versões (1.0 → 1.4)
+- Projeto educacional, em desenvolvimento ativo
+
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/Pesquisa%20independente-0d1117?style=flat-square&logoColor=00FF9C" alt="Pesquisa independente" /> <img src="https://img.shields.io/badge/Tor-0d1117?style=flat-square&logo=torproject&logoColor=00FF9C" alt="Tor" /> <img src="https://img.shields.io/badge/Markdown-0d1117?style=flat-square&logo=markdown&logoColor=00FF9C" alt="Markdown" /> <img src="https://img.shields.io/badge/Mermaid-0d1117?style=flat-square&logo=mermaid&logoColor=00FF9C" alt="Mermaid" /> &nbsp; [**▶ Ver repositório**](https://github.com/Udinocraft/WebAtlas)
+
+<br/>
+
+<!-- ─────────────── Cybermota Website ─────────────── -->
+### 💻 Cybermota Website
+
+**Meu site oficial: serviços, portfólio e orçamento num lugar só.** Se você precisa de um site, é por aqui que a gente começa.
+<br/><sub><i>My official site: services, portfolio and quotes in one place.</i></sub>
+
+<a href="https://cybermota-site.vercel.app/"><img src="assets/projects/cybermota-website.webp" width="100%" alt="Cybermota Website: página inicial com o emblema da marca" /></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧭 O que tem no site**
+- Sites institucionais, landing pages, sistemas web, software, análise de segurança e consultoria
+- Portfólio com **visualizador de código** embutido
+- Processo em 6 etapas e a fórmula de preço `P = (H × V) + R + M`, explicada em vídeo
+- Formulário de orçamento que chega direto por e-mail
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Por dentro**
+- HTML, CSS e JavaScript puro, sem framework e sem build
+- Função serverless na **Vercel** com validação no servidor, campo-armadilha anti-robô e limite por IP
+- Emblema com os ramos de louro animados, vetorizados do próprio logo
+- Cabeçalhos de segurança e política de privacidade (LGPD)
+
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00FF9C" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css&logoColor=00FF9C" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00FF9C" alt="JavaScript" /> <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=00FF9C" alt="Vercel" /> &nbsp; [**▶ Visitar site**](https://cybermota-site.vercel.app/) · [Código](https://github.com/Udinocraft/Cybermota---Web)
+
 
 <!-- ═══════════════════════════  TERMINAL  ═══════════════════════════ -->
 ## ⌬ Root Access
