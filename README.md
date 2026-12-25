@@ -76,6 +76,8 @@ $ status --now
 <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=00BFFF" alt="Nmap" />
 <img src="https://img.shields.io/badge/Redes%20%2F%20Networking-0d1117?style=for-the-badge&logo=cisco&logoColor=00BFFF" alt="Networking" />
 <img src="https://img.shields.io/badge/Cybersecurity-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00BFFF" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/Ghidra-0d1117?style=for-the-badge&logoColor=00BFFF" alt="Ghidra" />
+<img src="https://img.shields.io/badge/Mullvad%20VPN-0d1117?style=for-the-badge&logo=mullvad&logoColor=00BFFF" alt="Mullvad VPN" />
 
 **Ferramentas / Tools**
 <br/>
