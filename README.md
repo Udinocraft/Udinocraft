@@ -98,7 +98,7 @@ $ status --now
 **Quebre senhas. Entenda segurança.** Um jogo educacional de cibersegurança com back-end em C e interface web, onde você ataca e defende um site contra um bot.
 <br/><sub><i>Break passwords. Understand security. An educational cybersecurity game with a C back-end and a web UI.</i></sub>
 
-<a href="https://cracklab-two.vercel.app/"><img src="assets/projects/cracklab.webp" width="100%" alt="CrackLab: tela inicial com a escolha entre Vítima e Invasor" /></a>
+<a href="https://cracklab-two.vercel.app/"><img src="assets/projects/cracklab.webp" width="100%" alt="CrackLab: tela inicial com a escolha entre Vítima, Invasor e Administrador" /></a>
 
 <table>
 <tr>
