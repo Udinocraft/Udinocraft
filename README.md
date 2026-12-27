@@ -132,10 +132,12 @@ $ status --now
 <!-- ─────────────── Simulador-Linux ─────────────── -->
 ### 🐧 Simulador-Linux
 
-**Um desktop inspirado no Linux, feito do zero em Python.** Login, janelas, aplicativos e um terminal de verdade, com varredura de rede embutida.
-<br/><sub><i>A Linux-inspired desktop built from scratch in Python, with a real terminal and built-in network scanning.</i></sub>
+**Um desktop inspirado no Linux, feito do zero em Python.** Login, janelas, aplicativos, banco, jogos e um terminal de verdade, com varredura de rede embutida, em 7 idiomas.
+<br/><sub><i>A Linux-inspired desktop built from scratch in Python: apps, a bank, games and a real terminal with built-in network scanning, in 7 languages.</i></sub>
 
 <a href="https://github.com/Udinocraft/Simulador-Linux"><img src="assets/projects/simulador-linux.webp" width="100%" alt="Simulador-Linux: terminal rodando uma varredura Py-Nmap sobre a área de trabalho" /></a>
+
+<a href="https://github.com/Udinocraft/Simulador-Linux"><img src="assets/projects/simulador-linux-recursos.webp" width="100%" alt="Simulador-Linux: jogo da cobrinha com loja de skins, banco do simulador e escolha entre 7 idiomas" /></a>
 
 <table>
 <tr>
@@ -144,8 +146,9 @@ $ status --now
 **🖥️ O sistema**
 - Tela de login e bloqueio de sessão, com limite de tentativas
 - Área de trabalho em **Tkinter** com janelas independentes
-- Navegador, calculadora, calendário, relógios mundiais e gerenciador de pastas
-- Plataforma com **5 jogos**
+- Navegador, calculadora, calendário, gerenciador de pastas e relógios em 8 fusos horários
+- **Banco** com saldo e extrato na moeda do país escolhido
+- **6 jogos**, incluindo a **cobrinha**, com loja de skins pagas com o saldo do banco
 
 </td>
 <td width="50%" valign="top">
@@ -153,14 +156,18 @@ $ status --now
 **💻 O terminal**
 - Comandos do Linux (`ls -la`, `cd`, `mkdir`, `cat`, `rm`, `uname -a`...) num sistema de arquivos virtual
 - **Py-Nmap 2.0**: varredura TCP real, com portas, serviços e banners
+- `ping` com TCP real e estatísticas
 - Gerador de senhas com `secrets`, histórico e efeito Matrix
-- Interface e documentação em PT-BR e EN-UK
+
+**🌍 7 idiomas**
+- Português, inglês (EUA e Reino Unido), mandarim, japonês, russo e alemão
+- O idioma muda os textos, as datas, a moeda e a conta do banco
 
 </td>
 </tr>
 </table>
 
-<img src="https://img.shields.io/badge/Python%203.9%2B-0d1117?style=flat-square&logo=python&logoColor=00FF9C" alt="Python" /> <img src="https://img.shields.io/badge/Tkinter%20GUI-0d1117?style=flat-square&logoColor=00FF9C" alt="Tkinter" /> <img src="https://img.shields.io/badge/Py--Nmap-0d1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C" alt="Py-Nmap" /> <img src="https://img.shields.io/badge/POO-0d1117?style=flat-square&logoColor=00FF9C" alt="POO" /> &nbsp; [**▶ Ver repositório**](https://github.com/Udinocraft/Simulador-Linux)
+<img src="https://img.shields.io/badge/Python%203.9%2B-0d1117?style=flat-square&logo=python&logoColor=00FF9C" alt="Python" /> <img src="https://img.shields.io/badge/Tkinter%20GUI-0d1117?style=flat-square&logoColor=00FF9C" alt="Tkinter" /> <img src="https://img.shields.io/badge/Py--Nmap-0d1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C" alt="Py-Nmap" /> <img src="https://img.shields.io/badge/POO-0d1117?style=flat-square&logoColor=00FF9C" alt="POO" /> <img src="https://img.shields.io/badge/7%20idiomas-0d1117?style=flat-square&logo=googletranslate&logoColor=00FF9C" alt="7 idiomas" /> &nbsp; [**▶ Ver repositório**](https://github.com/Udinocraft/Simulador-Linux)
 
 <br/>
 
